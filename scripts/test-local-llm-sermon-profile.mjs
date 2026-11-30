@@ -212,11 +212,11 @@ if (!html.includes('beginSermonParts') || !html.includes('fetchLessonSeriesTitle
 if (!html.includes('lessonSeriesTitleBanner') || !html.includes('buildLessonSeriesTitlePromptBlock')) {
   throw new Error('index.html missing lesson series title banner/prompt block');
 }
-if (!html.includes('buildTechnologyKingdomForgeBlock') || !html.includes('isTechnologyForgeContext')) {
-  throw new Error('index.html missing Yah/Bez technology kingdom forge framing');
+if (html.includes('buildTechnologyKingdomForgeBlock') || html.includes('isTechnologyForgeContext')) {
+  throw new Error('index.html still carries the technology kingdom trope (tech mention forces a save-our-people-with-tech sermon)');
 }
-if (!html.includes('KINGDOM UNDER BABYLON') || !html.includes('TECHNOLOGY FORGE')) {
-  throw new Error('index.html missing technology kingdom teaching block text');
+if (!html.includes('NO SAVE-THE-PEOPLE-WITH-TECH TROPE')) {
+  throw new Error('index.html missing tech-mention ban for the save-the-people-with-tech trope');
 }
 if (!html.includes('buildElevenLabsAudioTagsBlock') || !html.includes('ELEVEN_TAGGED_TTS_BOT')) {
   throw new Error('index.html missing Eleven v4 tag guidance and tagged TTS routing');
