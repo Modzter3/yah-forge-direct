@@ -5,7 +5,7 @@ const html=fs.readFileSync('public/index.html','utf8');
 // Compile all inline scripts to catch accidental syntax errors in prompt strings.
 for(const m of html.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/gi))new vm.Script(m[1]);
 const context=vm.createContext({window:{},isNameDropEnabled:()=>false,isNewsWeaveEnabled:()=>false,buildYahChatBezSunoBlock:()=>'SUNO_STUB'});
-for(const name of ['buildWordHammerDoctrineBlock','buildYahChatDietaryBlock','buildYahChatForbiddenBlock','buildYahDirectVoiceBlock','buildForgeIdentityFrameworkLine','buildWatchersSethiteDoctrineBlock','buildYahushaMinistryIsraelIdentityBlock','buildBezStoryGrammarBlock','buildSpoilingTheHeathenDoctrineBlock','buildSpoilingTheHeathenBezBlock','buildForgeTheologicalFrameworkBlock','buildYahChatSystemBlock','buildYahChatBezSystemBlock']){
+for(const name of ['buildWordHammerDoctrineBlock','buildYahChatDietaryBlock','buildYahChatForbiddenBlock','buildYahDirectVoiceBlock','buildForgeIdentityFrameworkLine','buildWatchersSethiteDoctrineBlock','buildYahushaMinistryIsraelIdentityBlock','buildBezStoryGrammarBlock','buildSpoilingTheHeathenDoctrineBlock','buildSpoilingTheHeathenBezBlock','buildForgeTheologicalFrameworkBlock','buildYahChatSystemBlock','buildYahChatBezSystemBlock','yahChatTouchesDietTopic','buildYahChatNoRepeatBlock','yahChatRepeatPhraseHits','yahChatHeadings','looksLikeYahChatRepeat']){
  const start=html.indexOf('function '+name+'(');assert.ok(start>=0,name);
  const end=html.indexOf('\nfunction ',start+1);
  vm.runInContext(html.slice(start,end),context);
