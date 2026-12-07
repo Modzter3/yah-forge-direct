@@ -33,6 +33,7 @@
     "test:subscription-providers": "node scripts/test-subscription-providers.mjs",
     "test:yah-chat-nanogpt": "node tests/yah-chat-nanogpt.cjs",
     "test:yah-chat-spoiling-doctrine": "node tests/yah-chat-spoiling-doctrine.cjs",
+    "test:yah-chat-no-repeat": "node tests/yah-chat-no-repeat.cjs",
     "test:theatre-commentary-off": "node tests/theatre-commentary-off.cjs",
     "test:wait-indicator": "node tests/wait-indicator.cjs",
     "test:theatre-counter-play": "node tests/theatre-counter-play.cjs",
